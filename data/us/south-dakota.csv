@@ -1,4 +1,5 @@
 id,name,website,careers_url,industry,field,city,ee_relevant,source_url,last_verified,notes
+3m-aberdeen,3M,https://www.3m.com/,https://careers.3m.com/,mining-materials,materials,Aberdeen,true,https://careers.3m.com/en/location/south-dakota-jobs/5/6252001-5769223/3,2026-12-07,Manufacturing site; manufacturing and quality engineering roles.
 ae2s-rapid-city,AE2S,https://www.ae2s.com/,,construction-engineering,engineering-services,Rapid City,true,https://www.ae2s.com/locations,2026-11-24,Rapid City office on the locations page.
 ae2s-sioux-falls,AE2S,https://www.ae2s.com/,,construction-engineering,engineering-services,Sioux Falls,true,https://www.ae2s.com/about-us/locations/,2026-11-18,Sioux Falls office on the locations page.
 ae2s-spearfish,AE2S,https://www.ae2s.com/,,construction-engineering,engineering-services,Spearfish,true,https://www.ae2s.com/locations,2026-11-24,Spearfish office on the locations page.
@@ -27,6 +28,7 @@ burns-mcdonnell-sioux-falls,Burns & McDonnell,https://www.burnsmcd.com/,,constru
 butte-electric-newell,Butte Electric Cooperative,https://www.butteelectric.com/,,energy-utilities,electric-utility,Newell,true,https://www.butteelectric.com/,2026-11-27,Electric distribution cooperative; office location in Newell.
 central-electric-cooperative-mitchell,Central Electric Cooperative,https://www.cec.coop/,,energy-utilities,electric-utility,Mitchell,true,https://www.centralec.coop/,2026-12-03,Electric cooperative headquartered in Mitchell.
 charles-mix-electric-lake-andes,Charles Mix Electric Association,https://www.cme.coop/,,energy-utilities,electric-utility,Lake Andes,true,https://www.cme.coop/,2026-11-27,Electric distribution cooperative; site gives its Lake Andes address.
+citi-sioux-falls,Citi,https://www.citigroup.com/,,software-it,enterprise-software,Sioux Falls,,https://www.citigroup.com/global/about-us/global-presence/united-states,2026-12-07,Credit card operations center; technology and operations roles.
 clay-union-electric-vermillion,Clay-Union Electric,https://www.clayunionelectric.coop/,,energy-utilities,electric-utility,Vermillion,true,https://www.clayunionelectric.coop/,2026-11-27,Electric distribution cooperative; site gives its Vermillion office.
 codington-clark-electric-watertown,Codington-Clark Electric Cooperative,https://ccelectric.coop/,,energy-utilities,electric-utility,Watertown,true,https://ccelectric.coop/,2026-11-27,Electric distribution cooperative; business office just outside Watertown.
 dakota-digital-sioux-falls,Dakota Digital,https://www.dakotadigital.com/,,automotive,vehicle-electronics,Sioux Falls,true,https://www.dakotadigital.com/index.cfm/page/ptype=page/page_cd=contact/contact.htm,2026-11-18,Address on the contact page; digital instrumentation for vehicles.
