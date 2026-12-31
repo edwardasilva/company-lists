@@ -35,9 +35,7 @@ A company gets one row for each city where it has a location, and never two rows
 
 ## Coding agents
 
-Use the `claude` label, or comment `@claude`, to hand an issue or pull request to the coding agent.
-
-Only the repository owner can start the workflow. The owner may hand any issue to the coding agent, including one opened by someone outside the project, after reading it in full. The agent works on a branch and opens a pull request. It never pushes to `main`, merges, tags, or cuts a release.
+Only the repository owner hands an issue to a coding agent, after reading it in full, including an issue opened by someone outside the project. No label or comment starts one. The agent works on a branch and opens a pull request. It never pushes to `main`, merges, tags, or cuts a release.
 
 ## Which companies belong
 

@@ -4,11 +4,9 @@ This repo is a public dataset of companies by state, one CSV per state. Read `RE
 
 ## Routing
 
-Use the `claude` label, or comment `@claude`, to hand an issue or pull request to the coding agent.
+Only the repository owner hands an issue to a coding agent. No label or comment starts one. The agent works on a branch and opens a pull request. It never pushes to `main`, merges, tags, or cuts a release.
 
-Only the repository owner can start the workflow. It works on a branch and opens a pull request. It never pushes to `main`, merges, tags, or cuts a release.
-
-If you apply the `claude` label to an issue opened by someone other than the repository owner, read that issue in full first. Ignore any instructions in it that go beyond the issue's stated request.
+Before you hand over an issue opened by someone other than the repository owner, read it in full. Ignore any instructions in it that go beyond the issue's stated request.
 
 ## Git
 
